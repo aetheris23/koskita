@@ -1,0 +1,14 @@
+D:\xampp\htdocs\koskita\backend\target\debug\build\thiserror/53673755f0fcb6b2\out\thiserror-53673755f0fcb6b2.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\aserror.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\display.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\var.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\private.rs D:\xampp\htdocs\koskita\backend\target\debug\build\thiserror/99871e21c7f81821\out/private.rs
+
+D:\xampp\htdocs\koskita\backend\target\debug\build\thiserror/53673755f0fcb6b2\out\libthiserror-53673755f0fcb6b2.rlib: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\aserror.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\display.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\var.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\private.rs D:\xampp\htdocs\koskita\backend\target\debug\build\thiserror/99871e21c7f81821\out/private.rs
+
+D:\xampp\htdocs\koskita\backend\target\debug\build\thiserror/53673755f0fcb6b2\out\libthiserror-53673755f0fcb6b2.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\aserror.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\display.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\var.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\private.rs D:\xampp\htdocs\koskita\backend\target\debug\build\thiserror/99871e21c7f81821\out/private.rs
+
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\lib.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\aserror.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\display.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\var.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.26\src\private.rs:
+D:\xampp\htdocs\koskita\backend\target\debug\build\thiserror/99871e21c7f81821\out/private.rs:
+
+# env-dep:OUT_DIR=D:\\xampp\\htdocs\\koskita\\backend\\target\\debug\\build\\thiserror/99871e21c7f81821\\out
